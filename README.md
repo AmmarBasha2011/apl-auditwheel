@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة auditwheel للغة APL
 
 فحص حزم wheel. كلمات عربية للغة APL تلف حزمة Python الحقيقية `auditwheel`.
